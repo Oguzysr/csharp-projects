@@ -7,9 +7,7 @@
         {
             int secim;
             do
-            {
-                
-                
+            {          
                 MenuYazdir();
                 Console.Write("Seçiminiz = ");
                 secim=int.Parse(Console.ReadLine());
