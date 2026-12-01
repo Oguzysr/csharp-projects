@@ -21,3 +21,4 @@ C# konsol uygulaması olarak geliştirilmiş basit bir kelime tahmin oyunudur. �
 
 - **Visual Studio ile:** Proje dosyasını (`.csproj` veya `.sln`) açıp **Başlat** (`Ctrl + F5`) tuşuna basabilirsiniz.
 - **Komut satırı ile:** Proje klasöründe `dotnet run` komutunu çalıştırabilirsiniz.
+ 
